@@ -42,25 +42,25 @@ TAG_BG = {
 # ---------- story data ----------
 # (num, tag, region, field, headline, summary, source)
 LEADS = [
-    (1, "CONFIRMED", "Asia-Pacific", "Markets",
-     "INDIA'S CENTRAL BANK SHOCKS WITH A HALF-POINT HIKE",
-     "Reserve Bank lifts the repo rate 50 basis points to 6.0% in a surprise move.",
-     "Nikkei / Hindu BusinessLine, 4 Dec"),
-    (2, "CONFIRMED", "Latin America", "Politics",
-     "GONZALEZ COMES HOME AFTER TWO YEARS IN EXILE",
-     "Edmundo Gonzalez lands in Caracas to a hero's welcome; interim president pledges all political prisoners free by year-end.",
-     "AP / Al Jazeera, 4 Dec"),
-    (3, "CONFIRMED", "Asia-Pacific", "Diplomacy",
-     "KIM RIDES HOME AT DAWN AFTER HIS CHINA STATE VISIT",
-     "North Korea's leader returns by private train, ending his first state visit to China in 44 years.",
-     "KCNA via Reuters, 4 Dec"),
+    (1, "CONFIRMED", "North America", "Markets",
+     "US JOBS SHOCK: PAYROLLS FALL 6,000",
+     "November payrolls drop 6,000 vs +90,000 expected; jobless rate falls to 4.0% as 178,000 quit the workforce.",
+     "Reuters, 4 Dec"),
+    (2, "CONFIRMED", "North America", "Law",
+     "BOLTON GETS SIX MONTHS AND A $2.25M FINE",
+     "Ex-Trump adviser jailed for mishandling classified notes; prosecutors sought five years, Trump cheers.",
+     "CNN / AP, 4 Dec"),
+    (3, "CONFIRMED", "North America", "Tech",
+     "TSMC PLEDGES ANOTHER $100BN FOR THE US",
+     "Trump breaks ground on the fifth Phoenix fab; CEO C.C. Wei pledges more US investment.",
+     "Reuters, 4 Dec"),
 ]
 
 MIDS = [
     (4, "CONFIRMED", "Asia-Pacific", "Law",
-     "Duterte takes the stand at her impeachment trial",
-     "Philippines VP testifies; senators weigh P817m unexplained wealth.",
-     "Nikkei / Inquirer, 4 Dec"),
+     "Duterte testifies, defence rests; vote due 17 Dec",
+     "VP takes the stand for 11 hours, calls trial political persecution; Senate sets tentative verdict vote.",
+     "Inquirer / ABS-CBN, 4 Dec"),
     (5, "CONFIRMED", "Europe", "Security",
      "Kyiv holds a Day of Mourning for 13 killed",
      "City grieves for those killed in Russian strikes on 2-3 December.",
@@ -69,54 +69,54 @@ MIDS = [
      "Yoon's sentence cut to 23 years",
      "South Korean court reduces the ex-president's term on appeal.",
      "Reuters, 4 Dec 07:01 UTC"),
-    (7, "PENDING", "North America", "Politics",
-     "Trump at TSMC Arizona groundbreaking today",
-     "President due at the TSMC plant at 12:05 PM MT.",
-     "White House schedule, 4 Dec"),
-    (8, "CLAIM", "Middle East", "Security",
+    (7, "CONFIRMED", "Asia-Pacific", "Markets",
+     "RBI shocks with a half-point hike to 6.0%",
+     "Reserve Bank lifts the repo rate 50 basis points in a surprise move.",
+     "Nikkei, 4 Dec"),
+    (8, "CONFIRMED", "Latin America", "Politics",
+     "Gonzalez comes home after two years in exile",
+     "Opposition leader lands in Caracas; interim president pledges prisoners free by year-end.",
+     "AP, 4 Dec"),
+    (9, "CONFIRMED", "Asia-Pacific", "Diplomacy",
+     "Kim rides home at dawn after his China state visit",
+     "North Korea's leader returns by private train, ending a first state visit in 44 years.",
+     "KCNA via Reuters, 4 Dec"),
+    (10, "CLAIM", "Middle East", "Security",
      "IRGC: three more tankers hit mines since Thursday",
      "Iran's Guards say five tankers struck in two days.",
      "Jerusalem Post, 4 Dec"),
-    (9, "CONFIRMED", "Asia-Pacific", "Tech",
+    (11, "CONFIRMED", "Asia-Pacific", "Tech",
      "Monash IVF hit by data breach",
      "Australian fertility firm discloses unauthorised access.",
      "Reuters, 4 Dec 01:50 UTC"),
-    (10, "REPORTED", "Europe", "Energy",
+    (12, "REPORTED", "Europe", "Energy",
      "Ofgem weighs curbs on Scottish wind sales",
      "UK regulator considers limits as grid constraints bite.",
      "Reuters, 4 Dec 08:58 UTC"),
-    (11, "CONFIRMED", "Asia-Pacific", "Markets",
+    (13, "CONFIRMED", "Asia-Pacific", "Markets",
      "Kioxia files for US listing, plans 25% buyback",
      "Japanese chipmaker seeks a New York listing.",
      "Reuters, 4 Dec 07:29 UTC"),
-    (12, "CONFIRMED", "Asia-Pacific", "Markets",
+    (14, "CONFIRMED", "Asia-Pacific", "Markets",
      "Kospi +2.7% as Nikkei tops 62,000",
      "Asian shares rally in early Friday trading.",
      "Business Standard, 4 Dec"),
-    (13, "CONFIRMED", "Global", "Markets",
+    (15, "CONFIRMED", "Global", "Markets",
      "Bitcoin extends its fall to $52,358",
      "Crypto slide deepens after Thursday's rout.",
      "Business Standard, 4 Dec"),
-    (14, "PENDING", "North America", "Law",
-     "Bolton sentencing due today in Maryland",
-     "Ex-national security adviser faces sentence at 9:30am.",
-     "Court schedule, 4 Dec"),
-    (15, "PENDING", "North America", "Markets",
-     "US payrolls due today",
-     "November jobs report lands amid rate-cut bets.",
-     "BLS schedule, 4 Dec"),
 ]
 
 ALSO = [
     (16, "ONGOING", "Duterte ICC trial, Day 5: ex-UN rapporteur to testify", "Inquirer"),
-    (17, "ONGOING", "Chess Worlds, Game 9: Sindarov leads Gukesh 5-3", "Chess.com"),
+    (17, "CONFIRMED", "Chess Worlds, Game 9 drawn in 41 moves; Sindarov leads 5.5-3.5", "Chess.com"),
     (18, "CONFIRMED", "Chiefs beat Rams 17-10 on Thursday night", "Reuters"),
-    (19, "CONFIRMED", "Italy hit by 24-hour general strike", "traveltourister"),
+    (19, "CONFIRMED", "Italy strike disrupts flights; 70,000 passengers hit", "Travel & Tour World"),
     (20, "CONFIRMED", "Woolworths misled shoppers on discounts, court finds", "Reuters"),
     (21, "CONFIRMED", "Woolworths: customer database of ~14m records accessed", "ASX"),
     (22, "CONFIRMED", "Africa's Business Heroes names 2026 winner in Kigali", "APO"),
     (23, "REPORTED", "Taiwan tenders for 100,000t of US wheat", "Reuters"),
-    (24, "PENDING", "Trump to address Reagan defence forum tonight", "Schedule"),
+    (24, "CONFIRMED", "Trump keynotes Reagan defence forum, first sitting president to speak", "AP"),
     (25, "ONGOING", "EU research & space ministers meet in Brussels", "Council agenda"),
     (26, "REPORTED", "Eisenkot nears deal to form new Israeli government", "One Turn"),
     (27, "REPORTED", "Hezbollah supporters clash with police in Beirut", "One Turn"),
@@ -129,15 +129,24 @@ ALSO = [
     (34, "REPORTED", "Mummified body found on Swiss Aletsch glacier", "Sunday Guardian"),
     (35, "REPORTED", "Hasina: may return to Bangladesh around 16 Dec", "Careerindia"),
     (36, "REPORTED", "Winter storms flood Gaza displacement camps", "Careerindia"),
+    (37, "CONFIRMED", "Wall Street sinks: S&P -1.47%, Nasdaq -2.37%, chips -6.40%", "AP / Reuters"),
+    (38, "CONFIRMED", "Israel strikes six armed suspects in southern Syria", "Reuters"),
+    (39, "CONFIRMED", "Odermatt wins Beaver Creek downhill opener in 1:42.85", "Reuters"),
+    (40, "CONFIRMED", "Italy win maiden men's ODI, beating Nepal by 7 wickets", "Reuters"),
+    (41, "CONFIRMED", "Supreme Court clears way for Army's first execution in 65 years", "Reuters"),
+    (42, "REPORTED", "US regulators sue FIDE president Turlov for alleged fraud", "Guardian"),
+    (43, "CONFIRMED", "Namibia thrash Uganda by 108 runs in qualifier opener", "IANS"),
+    (44, "CONFIRMED", "Canada adds 23,900 jobs; jobless rate falls to 6.4%", "Reuters"),
+    (45, "REPORTED", "OpenAI missed Q4 revenue target by ~20%, WSJ reports", "WSJ"),
 ]
 
 NUMBERS = [
-    ("6.0%", "RBI repo rate after +50bps"),
-    ("+2.7%", "Kospi, Friday"),
-    ("62,000", "Nikkei, early Friday"),
-    ("$52,358", "Bitcoin"),
-    ("23 yrs", "Yoon's reduced sentence"),
-    ("266", "Woolworths products in court case"),
+    ("-6,000", "Nov US payrolls"),
+    ("4.0%", "US jobless rate"),
+    ("6 mo", "Bolton prison term"),
+    ("$100bn", "TSMC extra pledge"),
+    ("-2.37%", "Nasdaq Friday"),
+    ("6.0%", "RBI repo rate"),
 ]
 
 # (utc hour, minute, short label)
@@ -151,24 +160,26 @@ TIMELINE = [
     (7, 29, "Kioxia"),
     (8, 58, "Ofgem"),
     (9, 30, "EU Council"),
+    (13, 30, "BLS jobs"),
     (14, 0, "Chess G9"),
     (14, 30, "Bolton"),
-    (19, 5, "TSMC"),
+    (20, 5, "$100bn pledge"),
+    (21, 0, "Markets close"),
 ]
 
 # map pins: (story num, lon, lat, label)
 PINS = [
-    (1, 77.2, 28.6, "New Delhi"),
-    (2, -66.9, 10.5, "Caracas"),
-    (3, 116.4, 39.9, "Beijing"),
+    (1, -77.0, 38.9, "Washington"),
+    (3, -112.1, 33.4, "Phoenix"),
     (4, 121.0, 14.6, "Manila"),
     (5, 30.5, 50.4, "Kyiv"),
     (6, 127.0, 37.5, "Seoul"),
-    (7, -112.1, 33.4, "Phoenix"),
-    (8, 56.5, 26.5, "Gulf"),
-    (9, 145.0, -37.8, "Melbourne"),
-    (10, -0.1, 51.5, "London"),
-    (11, 139.7, 35.7, "Tokyo"),
+    (7, 77.2, 28.6, "New Delhi"),
+    (8, -66.9, 10.5, "Caracas"),
+    (9, 116.4, 39.9, "Beijing"),
+    (10, 56.5, 26.5, "Gulf"),
+    (11, 145.0, -37.8, "Melbourne"),
+    (13, 139.7, 35.7, "Tokyo"),
     (19, 12.5, 41.9, "Rome"),
 ]
 
@@ -177,7 +188,10 @@ EXCLUDED = ("Kyiv Oasis mall strike (3 Dec)  -  Nvidia hearing (3 Dec)  -  "
             "Trump permitting overhaul (3 Dec)  -  Nepal deaths (3 Dec)  -  "
             "Denmark-France pact (3 Dec)  -  US jobless claims 181,000 (3 Dec)  -  "
             "Canada Ukraine funding (3 Dec)  -  LA quake (3 Dec)  -  "
-            "Nasser Hospital strike (12 Nov)  -  Gaia DR4 map (2 Dec)")
+            "Nasser Hospital strike (12 Nov)  -  Gaia DR4 map (2 Dec)  -  "
+            "Bolton's July 2024 firing  -  TSMC's July $100bn (already pledged)  -  "
+            "Buffett death (1 Dec)  -  Nvidia -7.7% intraday (unverified)  -  "
+            "Bitcoin $51,946 (3 Dec snapshot)")
 
 # ---------- helpers ----------
 def wrap(draw, text, fnt, width):
@@ -230,7 +244,7 @@ def draw_masthead(draw):
     draw.rectangle([0, 0, W, 74], fill=NAVY)
     draw.rectangle([0, 74, W, 78], fill=GOLD)
     draw.text((12, 10), "THE WORLD TODAY", font=F_SERIF_B(40), fill=(255, 255, 255))
-    draw.text((12, 52), "FRIDAY  •  MORNING EDITION  •  36 STORIES  •  ALL VERIFIED 4 DEC 2026",
+    draw.text((12, 52), "FRIDAY  •  FULL-DAY EDITION  •  45 STORIES  •  ALL VERIFIED 4 DEC 2026",
               font=F_SANS_B(11), fill=(190, 200, 220))
     d = F_SERIF_B(30)
     draw.text((W - 12 - draw.textlength("4 DECEMBER 2026", font=d), 8),
@@ -253,13 +267,19 @@ def draw_counts(draw, y):
                    25: "Europe", 26: "Middle East", 27: "Middle East",
                    28: "Europe", 29: "Asia-Pacific", 30: "Africa",
                    31: "North America", 32: "North America", 33: "North America",
-                   34: "Europe", 35: "Asia-Pacific", 36: "Middle East"}
+                   34: "Europe", 35: "Asia-Pacific", 36: "Middle East",
+                   37: "North America", 38: "Middle East", 39: "Europe",
+                   40: "Asia-Pacific", 41: "North America", 42: "Europe",
+                   43: "Africa", 44: "North America", 45: "North America"}
     also_field = {16: "Law", 17: "Sport", 18: "Sport", 19: "Labour",
                   20: "Law", 21: "Tech", 22: "Business", 23: "Business",
                   24: "Politics", 25: "Science", 26: "Politics",
                   27: "Politics", 28: "Diplomacy", 29: "Politics",
                   30: "Politics", 31: "Weather", 32: "Law", 33: "Energy",
-                  34: "Science", 35: "Politics", 36: "Weather"}
+                  34: "Science", 35: "Politics", 36: "Weather",
+                  37: "Markets", 38: "Security", 39: "Sport",
+                  40: "Sport", 41: "Law", 42: "Sport",
+                  43: "Sport", 44: "Markets", 45: "Tech"}
     for n, tag, txt, src in ALSO:
         regions[also_region[n]] = regions.get(also_region[n], 0) + 1
         fields[also_field[n]] = fields.get(also_field[n], 0) + 1
@@ -276,83 +296,61 @@ def draw_counts(draw, y):
     return y + 26
 
 # ---------- lead illustrations (flat, drawn) ----------
-def illo_rbi(draw, x, y, w, h):
+def illo_jobs(draw, x, y, w, h):
+    draw.rectangle([x, y, x + w, y + h], fill=(232, 238, 244))
+    # falling bars: jobs growth fading to a November loss
+    base = y + h - 10
+    bars = [(48, (14, 110, 60)), (38, (14, 110, 60)),
+            (28, (176, 132, 24)), (14, (178, 34, 34))]
+    for i, (bh, col) in enumerate(bars):
+        bx = x + 20 + i * 34
+        draw.rectangle([bx, base - bh, bx + 26, base], fill=col)
+    draw.text((x + w - 108, y + 6), "-6,000", font=F_SANS_B(22), fill=RED)
+    draw.text((x + w - 108, y + 32), "NOV PAYROLLS", font=F_SANS_B(11), fill=NAVY)
+    draw.text((x + w - 108, y + 48), "vs +90k expected", font=F_SANS(9), fill=GREY)
+
+def illo_gavel(draw, x, y, w, h):
+    draw.rectangle([x, y, x + w, y + h], fill=(240, 236, 228))
+    # gavel: diagonal handle + head, sound block below
+    draw.line([(x + 26, y + h - 14), (x + 96, y + 16)], fill=(120, 70, 20), width=8)
+    draw.polygon([(x + 78, y + 6), (x + 128, y + 22), (x + 118, y + 42),
+                  (x + 68, y + 26)], fill=(90, 50, 15))
+    draw.rectangle([x + 100, y + h - 16, x + 150, y + h - 8], fill=(60, 60, 66))
+    # prison bars at the right edge
+    for i in range(3):
+        bx = x + w - 46 + i * 14
+        draw.rectangle([bx, y + 6, bx + 6, y + h - 6], fill=(60, 60, 66))
+    draw.text((x + 150, y + 8), "6 MO", font=F_SANS_B(24), fill=RED)
+    draw.text((x + 150, y + 36), "$2.25M FINE", font=F_SANS_B(12), fill=NAVY)
+
+def illo_chip(draw, x, y, w, h):
     draw.rectangle([x, y, x + w, y + h], fill=(232, 240, 248))
-    # bank building
-    bx, by, bw, bh = x + w // 2 - 52, y + h - 58, 104, 44
-    draw.rectangle([bx, by + 14, bx + bw, by + bh], fill=(250, 250, 250),
-                   outline=NAVY, width=2)
-    for i in range(5):
-        cx = bx + 12 + i * 20
-        draw.rectangle([cx, by + 20, cx + 8, by + bh - 4], fill=NAVY)
-    draw.polygon([(bx - 6, by + 14), (bx + bw + 6, by + 14),
-                  (bx + bw // 2, by - 4)], fill=RED)
-    draw.text((bx + bw // 2 - 6, by + 2), "$", font=F_SANS_B(11), fill=(255, 255, 255))
-    # rising arrow
-    ax, ay = x + 14, y + h - 30
-    draw.line([(ax, ay), (ax + 26, ay - 26), (ax + 52, ay - 44)], fill=(14, 110, 60), width=5)
-    draw.polygon([(ax + 52, ay - 44), (ax + 40, ay - 44), (ax + 52, ay - 32)],
-                 fill=(14, 110, 60))
-    draw.text((x + w - 78, y + 8), "+50bps", font=F_SANS_B(20), fill=(14, 110, 60))
-    draw.text((x + w - 78, y + 30), "to 6.0%", font=F_SANS_B(16), fill=NAVY)
-
-def illo_plane(draw, x, y, w, h):
-    draw.rectangle([x, y, x + w, y + h], fill=(214, 232, 246))
-    # sun + clouds
-    draw.ellipse([x + w - 52, y + 8, x + w - 20, y + 40], fill=(255, 214, 90))
-    for cx, cy in [(x + 20, y + 18), (x + 60, y + 30)]:
-        draw.ellipse([cx, cy, cx + 34, cy + 12], fill=(255, 255, 255))
-    # runway
-    draw.polygon([(x, y + h), (x + w, y + h), (x + w - 30, y + h - 34),
-                  (x + 30, y + h - 34)], fill=(90, 90, 90))
+    # chip with gold pins
+    cx, cy, s = x + 24, y + 14, 52
+    draw.rectangle([cx, cy, cx + s, cy + s], fill=NAVY, outline=GOLD, width=2)
+    draw.rectangle([cx + 12, cy + 12, cx + s - 12, cy + s - 12], fill=(255, 255, 255))
+    draw.text((cx + 19, cy + 20), "5nm", font=F_SANS_B(11), fill=NAVY)
     for i in range(4):
-        draw.line([(x + 60 + i * 46, y + h - 8), (x + 74 + i * 46, y + h - 8)],
-                  fill=(255, 255, 255), width=3)
-    # plane silhouette
-    px, py = x + w // 2 - 46, y + 34
-    draw.ellipse([px, py, px + 92, py + 16], fill=NAVY)          # fuselage
-    draw.polygon([(px + 70, py + 2), (px + 96, py - 12), (px + 96, py + 6)],
-                 fill=NAVY)                                       # tail
-    draw.polygon([(px + 30, py + 8), (px + 58, py + 30), (px + 66, py + 8)],
-                 fill=NAVY)                                       # wing
-    # flag stripes
-    fy = y + h - 26
-    draw.rectangle([x + 10, fy, x + 52, fy + 5], fill=(255, 204, 0))
-    draw.rectangle([x + 10, fy + 5, x + 52, fy + 10], fill=(0, 60, 180))
-    draw.rectangle([x + 10, fy + 10, x + 52, fy + 15], fill=(200, 30, 30))
-    draw.text((x + 60, fy - 2), "CARACAS", font=F_SANS_B(11), fill=NAVY)
+        px = cx + 8 + i * 12
+        draw.line([(px, cy - 6), (px, cy)], fill=GOLD, width=3)
+        draw.line([(px, cy + s), (px, cy + s + 6)], fill=GOLD, width=3)
+    # fab skyline
+    fx = x + 100
+    draw.rectangle([fx, y + 34, fx + 34, y + h - 8], fill=(28, 52, 96))
+    draw.rectangle([fx + 42, y + 22, fx + 76, y + h - 8], fill=(16, 32, 64))
+    draw.rectangle([fx + 84, y + 44, fx + 110, y + h - 8], fill=(28, 52, 96))
+    draw.text((x + w - 118, y + 8), "$100BN", font=F_SANS_B(22), fill=(14, 110, 60))
+    draw.text((x + w - 118, y + 34), "MORE FOR US", font=F_SANS_B(11), fill=NAVY)
 
-def illo_train(draw, x, y, w, h):
-    draw.rectangle([x, y, x + w, y + h], fill=(250, 226, 200))
-    # dawn sun
-    draw.ellipse([x + w // 2 - 26, y + 8, x + w // 2 + 26, y + 60],
-                 fill=(255, 150, 40))
-    draw.rectangle([x, y + 62, x + w, y + 66], fill=(255, 190, 90))
-    # tracks
-    draw.line([(x + 8, y + h - 14), (x + w - 8, y + h - 14)], fill=(60, 60, 60), width=3)
-    for i in range(9):
-        tx = x + 14 + i * 30
-        draw.line([(tx, y + h - 20), (tx + 6, y + h - 8)], fill=(60, 60, 60), width=2)
-    # locomotive + cars
-    ty = y + h - 52
-    draw.rectangle([x + 18, ty, x + 96, ty + 36], fill=(16, 32, 64))
-    draw.rectangle([x + 100, ty + 6, x + 168, ty + 36], fill=(120, 30, 30))
-    draw.rectangle([x + 172, ty + 6, x + 240, ty + 36], fill=(120, 30, 30))
-    for cx in (x + 30, x + 56, x + 82):
-        draw.rectangle([cx, ty + 8, cx + 16, ty + 20], fill=(190, 220, 245))
-    for cx in (x + 112, x + 140, x + 184, x + 212):
-        draw.rectangle([cx, ty + 12, cx + 18, ty + 24], fill=(255, 230, 180))
-    draw.text((x + 14, y + 6), "DAWN  •  PRIVATE TRAIN", font=F_SANS_B(11), fill=(120, 50, 10))
-
-ILLOS = {1: illo_rbi, 2: illo_plane, 3: illo_train}
+ILLOS = {1: illo_jobs, 2: illo_gavel, 3: illo_chip}
 
 def draw_leads(draw, y):
     col_w = (W - 24 - 16) // 3
     for i, (num, tag, region, field, head, summ, src) in enumerate(LEADS):
         x = 12 + i * (col_w + 8)
-        ILLOS[num](draw, x, y, col_w, 90)
-        draw.rectangle([x, y + 90, x + col_w, y + 92], fill=GOLD)
-        hy = y + 94
+        ILLOS[num](draw, x, y, col_w, 74)
+        draw.rectangle([x, y + 74, x + col_w, y + 76], fill=GOLD)
+        hy = y + 78
         tag_chip(draw, x, hy, tag, F_SANS_B(9))
         draw.text((x + 52, hy + 1), "#%d  %s" % (num, region.upper()),
                   font=F_SANS_B(9), fill=GREY)
@@ -365,8 +363,8 @@ def draw_leads(draw, y):
         for ln in sl[:2]:
             draw.text((x, ty), ln, font=F_SANS(10), fill=(60, 60, 58))
             ty += 12
-        draw.text((x, y + 168), src, font=F_SANS(8), fill=GREY)
-    return y + 174
+        draw.text((x, y + 150), src, font=F_SANS(8), fill=GREY)
+    return y + 162
 
 # ---------- numbers strip ----------
 def draw_numbers(draw, y):
@@ -393,7 +391,7 @@ def draw_timeline(draw, y):
         draw.ellipse([x - 4, y0 + 4, x + 4, y0 + 12], fill=RED, outline=(255, 255, 255))
     # labels in three staggered rows under the bar
     labels = sorted(TIMELINE, key=lambda t: t[0] + t[1] / 60.0)
-    row_y = [y0 + 26, y0 + 37, y0 + 48]
+    row_y = [y0 + 25, y0 + 35, y0 + 45]
     for idx, (h, m, label) in enumerate(labels):
         x = 12 + (W - 24) * (h + m / 60.0) / 24
         txt = "%02d:%02d %s" % (h, m, label)
@@ -402,13 +400,13 @@ def draw_timeline(draw, y):
         lx = min(max(x - tw / 2, 10), W - 12 - tw)
         ry = row_y[idx % 3]
         draw.text((lx, ry), txt, font=f, fill=(60, 60, 58))
-    return y0 + 56
+    return y0 + 54
 
 # ---------- mids ----------
 def draw_mids(draw, y):
     y = section_head(draw, 12, y, W - 24, "THE DAY'S NEWS  —  12 MORE STORIES")
     col_w = (W - 24 - 12) // 2
-    row_h = 38
+    row_h = 37
     for i, (num, tag, region, field, head, summ, src) in enumerate(MIDS):
         col = i % 2
         row = i // 2
@@ -431,9 +429,9 @@ def draw_mids(draw, y):
 
 # ---------- ALSO list ----------
 def draw_also(draw, y):
-    y = section_head(draw, 12, y, W - 24, "ALSO ON FRIDAY  —  21 MORE")
+    y = section_head(draw, 12, y, W - 24, "ALSO ON FRIDAY  —  30 MORE")
     col_w = (W - 24 - 16) // 3
-    row_h = 21
+    row_h = 19
     for i, (num, tag, txt, src) in enumerate(ALSO):
         col = i % 3
         row = i // 3
@@ -459,7 +457,8 @@ def draw_also(draw, y):
             head = head + " …"
         draw.text((hx, ty + 1), head, font=f, fill=INK)
         draw.text((x + 24, ty + 12), src, font=F_SANS(7), fill=GREY)
-    return y + 7 * row_h + 4
+    rows = (len(ALSO) + 2) // 3
+    return y + rows * row_h + 4
 
 # ---------- world map ----------
 CONTINENTS = [
@@ -525,33 +524,33 @@ def draw_map(draw, y, h):
 def draw_map_key(draw, y, h):
     x0 = 652
     draw.text((x0, y), "PIN KEY — STORY NUMBERS ON THE MAP", font=F_SANS_B(10), fill=NAVY)
-    short = {1: "RBI — New Delhi", 2: "Gonzalez — Caracas",
-             3: "Kim — Beijing", 4: "Duterte — Manila",
-             5: "Kyiv mourns", 6: "Yoon — Seoul",
-             7: "TSMC — Phoenix", 8: "Tankers — Gulf",
-             9: "Monash — Melbourne", 10: "Ofgem — London",
-             11: "Kioxia — Tokyo", 19: "Italy — Rome"}
-    ty = y + 16
+    short = {1: "Payrolls — Washington", 3: "TSMC — Phoenix",
+             4: "Duterte — Manila", 5: "Kyiv mourns",
+             6: "Yoon — Seoul", 7: "RBI — New Delhi",
+             8: "Gonzalez — Caracas", 9: "Kim — Beijing",
+             10: "Tankers — Gulf", 11: "Monash — Melbourne",
+             13: "Kioxia — Tokyo", 19: "Italy — Rome"}
+    ty = y + 14
     for i, (num, lon, lat, label) in enumerate(PINS):
         col = i % 3
         row = i // 3
         x = x0 + col * 122
-        yy = ty + row * 13
+        yy = ty + row * 12
         draw.ellipse([x, yy, x + 11, yy + 11], fill=RED)
         t = str(num)
         tw = draw.textlength(t, font=F_SANS_B(7))
         draw.text((x + 5.5 - tw / 2, yy + 1), t, font=F_SANS_B(7), fill=(255, 255, 255))
         draw.text((x + 14, yy + 1), short[num], font=F_SANS(8), fill=INK)
-    ly = ty + 4 * 13 + 6
+    ly = ty + 4 * 12 + 6
     draw.text((x0, ly), "HOW WE TAG EACH STORY", font=F_SANS_B(10), fill=NAVY)
-    ly += 15
+    ly += 12
     for i, tag in enumerate(["CONFIRMED", "OFFICIAL", "REPORTED", "CLAIM", "ONGOING", "PENDING"]):
         col = i % 3
         row = i // 3
         x = x0 + col * 122
-        yy = ly + row * 14
+        yy = ly + row * 12
         tag_chip(draw, x, yy, tag, F_SANS_B(7))
-    return ly + 2 * 14
+    return ly + 2 * 12
 
 # ---------- DATE CHECK footer ----------
 def draw_datecheck(draw, y):
@@ -563,8 +562,8 @@ def draw_datecheck(draw, y):
         draw.text((16, ty), ln, font=F_SANS(9), fill=INK)
         ty += 11
     draw.text((16, y + 53),
-              "All 36 stories above happened or were first reported on Friday 4 December 2026. "
-              "Sources: Reuters, AP, Nikkei, KCNA, Inquirer, Chess.com, ASX, Council of the EU.",
+              "All 45 stories above happened or were first reported on Friday 4 December 2026. "
+              "Sources: Reuters, AP, CNN, WSJ, Guardian, Nikkei, KCNA, Inquirer, Chess.com, ASX, Council of the EU.",
               font=F_SANS(8), fill=GREY)
     return y + 66
 
@@ -580,7 +579,7 @@ def main():
     y = draw_mids(draw, y + 2)
     y = draw_also(draw, y + 2)
     map_y = y + 2
-    map_h = 117
+    map_h = 104
     draw_map(draw, map_y, map_h)
     draw_map_key(draw, map_y, map_h)
     draw_datecheck(draw, map_y + map_h + 6)
